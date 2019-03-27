@@ -1,6 +1,6 @@
 Welcome to the predictions_analysis wiki!
 
-Software requirements: [PackRat] (https://github.com/vramku/predictions_analysis/tree/NYCT/packrat)and Windows OS
+Software requirements: ([PackRat] (https://github.com/vramku/predictions_analysis/tree/NYCT/packrat)) and Windows OS
 
 For NYCT, please clone NYCT branch
 
